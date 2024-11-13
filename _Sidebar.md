@@ -1,4 +1,4 @@
-# Installation & Configuration
+## Installation & Configuration
 
 [Requirements](https://github.com/kemalyen/product-api/wiki/Installation-&-Configuration#requirements)
 
@@ -11,7 +11,7 @@
 [Configuration](https://github.com/kemalyen/product-api/wiki/Installation-&-Configuration#configuration)
 
 
-# Account Management
+## Account Management
 
 [What are the Accounts?](Account-Management#what-are-the-accounts)
 
@@ -26,7 +26,7 @@
 [Account Product Pricing](https://github.com/kemalyen/product-api/wiki/Account-Management#account-product-pricing)
 
 
-# Authentication
+## Authentication
 
 [Who can generate a token](https://github.com/kemalyen/product-api/wiki/Authentication#who-can-generate-a-token)
 
@@ -34,18 +34,19 @@
 
 [Expiring a token](https://github.com/kemalyen/product-api/wiki/Authentication#expiring-a-token)
 
-# Product Management
 
-(Creating a Product](https://github.com/kemalyen/product-api/wiki/Product-Management#creating-a-product)
+## Product Management
 
-(Updating the products](https://github.com/kemalyen/product-api/wiki/Product-Management#updating-the-products)
+[Creating a Product](https://github.com/kemalyen/product-api/wiki/Product-Management#creating-a-product)
 
-(Deleting a product](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
+[Updating the products](https://github.com/kemalyen/product-api/wiki/Product-Management#updating-the-products)
 
-(Adding a product to a category](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
+[Deleting a product](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
+
+[Adding a product to a category](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
 
 
-# Category Management
+## Category Management
 
 [Creating a Category](https://github.com/kemalyen/product-api/wiki/Category-Management#creating-a-category)
 
