@@ -34,6 +34,16 @@
 
 [Expiring a token](https://github.com/kemalyen/product-api/wiki/Authentication#expiring-a-token)
 
+# Product Management
+
+(Creating a Product](https://github.com/kemalyen/product-api/wiki/Product-Management#creating-a-product)
+
+(Updating the products](https://github.com/kemalyen/product-api/wiki/Product-Management#updating-the-products)
+
+(Deleting a product](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
+
+(Adding a product to a category](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
+
 
 # Category Management
 
