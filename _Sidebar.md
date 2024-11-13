@@ -10,3 +10,13 @@
 [Roles](https://github.com/kemalyen/product-api/wiki/Account-Management#roles)
 
 [Account Product Pricing](https://github.com/kemalyen/product-api/wiki/Account-Management#account-product-pricing)
+
+
+#Authentication
+
+[Who can generate a token](https://github.com/kemalyen/product-api/wiki/Authentication#who-can-generate-a-token)
+
+[Generating a token](https://github.com/kemalyen/product-api/wiki/Authentication#generating-a-token)
+
+
+[Expiring a token](https://github.com/kemalyen/product-api/wiki/Authentication#expiring-a-token)
