@@ -114,6 +114,7 @@ Response
 ```
 
 Listing all accounts
+
 ```
 curl --request GET \
   --url https://api.test/api/accounts \
@@ -559,3 +560,36 @@ Response
 ```
 
 ### Account Product Pricing
+
+Admin can update the product price for an account. So you need to pass the account Id and product Id in the URL. If there's no price for the product, the system will create a new price. 
+
+Request
+```
+curl --request PATCH \
+  --url https://api.test/api/accounts/2/price/33 \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer 5BH4X08VkA5S1XLMXgbNaSkL4SOgLvdW9qtMXrLI9aac486d' \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: insomnia/10.0.0' \
+  --data '{
+	"price": 108.48
+}'
+```
+
+Response
+```
+{
+	"data": {
+		"type": "product_price",
+		"id": 51,
+		"attributes": {
+			"account_id": 2,
+			"product_id": 33,
+			"price": 108.48
+		},
+		"links": {
+			"self": "https:\/\/api.test\/api\/products\/33"
+		}
+	}
+}
+```
