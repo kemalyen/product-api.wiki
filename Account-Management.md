@@ -21,6 +21,7 @@ curl --request POST \
 ```
 
 Response
+```
 {
 	"data": {
 		"type": "account",
@@ -32,7 +33,7 @@ Response
 		}
 	}
 }
-
+```
 
 ### Managing Account 
 
