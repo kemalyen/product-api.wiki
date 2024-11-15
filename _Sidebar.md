@@ -42,7 +42,7 @@
 
 [Deleting a product](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
 
-[Filtering products](https://github.com/kemalyen/product-api/wiki/Product-Management#filtering -a-products)
+[Filtering products](https://github.com/kemalyen/product-api/wiki/Product-Management#filtering-a-products)
 
 [Adding a product to a category](https://github.com/kemalyen/product-api/wiki/Product-Management#deleting-a-products)
 
