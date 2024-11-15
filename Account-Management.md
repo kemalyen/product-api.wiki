@@ -515,5 +515,47 @@ Response
 }
 ```
 
+Showing your data
+
+```
+curl --request GET \
+  --url https://api.test/api/me \
+  --header 'Accept: application/json' \
+  --header 'Authorization: Bearer 5BH4X08VkA5S1XLMXgbNaSkL4SOgLvdW9qtMXrLI9aac486d' \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: insomnia/10.0.0'
+```
+
+Response
+
+```
+{
+	"data": {
+		"type": "user",
+		"id": 10,
+		"attributes": {
+			"name": "Admin User",
+			"email": "admin@example.com"
+		},
+		"relationships": {
+			"roles": {
+				"data": {
+					"type": "roles",
+					"name": "Admin"
+				}
+			}
+		},
+		"includes": {
+			"type": "account",
+			"id": 6,
+			"attributes": {
+				"name": "Bogisich, Schamberger and Haley",
+				"account_number": "54202",
+				"status": "pending"
+			}
+		}
+	}
+}
+```
 
 ### Account Product Pricing
